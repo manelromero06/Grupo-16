@@ -1,0 +1,359 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabecera y menú */
+header {
+    background-color: #1a1a1a;
+    padding: 10px 20px;
+    border-bottom: 3px solid #ff3b3b;
+}
+
+#menu {
+    width: 96%;
+    max-width: 1220px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#enlace_anterior,
+#enlace_siguiente,
+#index_siguiente {
+    background-color: #ff3b3b;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 6px 16px;
+    border-radius: 5px;
+}
+
+#index_siguiente {
+    margin-left: auto;
+}
+
+#enlace_anterior:hover,
+#enlace_siguiente:hover,
+#index_siguiente:hover {
+    background-color: #d92b2b;
+}
+
+/* Index */
+#contenido_principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:    px;
+}
+
+#info_grupo {
+    width: 80%;
+    max-width: 650px;
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 35px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+#titulo_grupo {
+    font-size: 40px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+#numero_grupo {
+    font-size: 28px;
+    color: #ff3b3b;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#nombre_proyecto {
+    font-size: 24px;
+    color: #555555;
+}
+
+/* Página 02-proyecto (PACT en 4 columnas para evitar scroll) */
+#contenido_proyecto {
+    flex: 1;
+    width: 96%;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 10px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#resumen_tarea {
+    background-color: #f5f5f5;
+    padding: 12px 18px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+#titulo_resumen {
+    font-size: 40px;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+    border-left: 4px solid #ff3b3b;
+    padding-left: 10px;
+}
+
+#titulo_pact {
+    font-size: 26px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+    border-left: 4px solid #ff3b3b;
+    padding-left: 10px;
+}
+
+#texto_resumen {
+    font-size: 24px;
+    line-height: 28px;
+    color: #555555;
+}
+
+#contenedor_pact {
+    display: flex;
+    justify-content: space-between;
+}
+
+#pact_personas,
+#pact_actividades,
+#pact_contextos,
+#pact_tecnologias {
+    width: 24%;
+    background-color: #f5f5f5;
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+#contenedor_pact h3 {
+    font-size: 26px;
+    color: #ff3b3b;
+    margin-bottom: 6px;
+}
+
+#contenedor_pact p {
+    font-size: 24px;
+    line-height: 28px;
+    color: #555555;
+}
+
+/* Página 03-benchmarking */
+#contenido_benchmarking {
+    flex: 1;
+    width: 96%;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: center;
+}
+
+#titulo_benchmarking {
+    width: 100%;
+    font-size: 40px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+#objetos_analizados,
+#criterios_comparacion,
+#decisiones_diseno {
+    background-color: #f5f5f5;
+    padding: 12px 16px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#objetos_analizados {
+    width: 32%;
+}
+
+#criterios_comparacion {
+    width: 66%;
+}
+
+#decisiones_diseno {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.subtitulo_benchmarking {
+    font-size: 26px;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+    border-left: 4px solid #ff3b3b;
+    padding-left: 10px;
+}
+
+#lista_objetos,
+#lista_decisiones {
+    padding-left: 25px;
+    color: #555555;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+#lista_objetos li,
+#lista_decisiones li {
+    margin-bottom: 4px;
+}
+
+#tabla_criterios {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+#tabla_criterios th,
+#tabla_criterios td {
+    border: 1px solid #dddddd;
+    padding: 4px 8px;
+    text-align: left;
+    font-size: 24px;
+}
+
+#tabla_criterios th {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Páginas 04 a 11 (distribución en columnas sin scroll) */
+.contenedor_pagina {
+    flex: 1;
+    width: 96%;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.titulo_pagina {
+    width: 100%;
+    font-size: 40px;
+    color: #1a1a1a;
+    margin-bottom: 12px;
+}
+
+.caja_contenido {
+    width: 49%;
+    background-color: #f5f5f5;
+    padding: 14px 18px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.subtitulo_caja {
+    font-size: 26px;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+    border-left: 4px solid #ff3b3b;
+    padding-left: 10px;
+}
+
+.texto_caja {
+    font-size: 24px;
+    color: #555555;
+    line-height: 28px;
+}
+
+/* 04-sketch: 5 imágenes en una sola fila */
+#galeria_sketch,
+#cambios_figma {
+    width: 100%;
+}
+
+.galeria_imagenes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.imagen_sketch {
+    width: 19%;
+    max-height: 220px;
+    object-fit: contain;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+/* 06-figma-error: 3 columnas */
+#captura_error {
+    width: 38%;
+}
+
+#descripcion_error,
+#recuperacion_usuario {
+    width: 29%;
+}
+
+/* 10-dificultades: 3 columnas */
+#parte_desafiante,
+#fallos_soluciones,
+#mejoras_futuras {
+    width: 32%;
+}
+
+/* Imágenes grandes (05, 06, 07, 08, 09) */
+.imagen_grande,
+#captura_componentes img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 260px;
+    display: block;
+    margin: 0 auto 10px auto;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+#captura_componentes img {
+    max-height: 140px;
+}
+
+#pagina_relevante .imagen_grande {
+    max-height: 330px;
+    margin-bottom: 0;
+}
+
+/* Pie de página */
+footer {
+    background-color: #1a1a1a;
+    text-align: center;
+    padding: 10px;
+}
+
+#autores_proyecto {
+    font-size: 18px;
+    color: #cccccc;
+}
